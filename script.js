@@ -182,7 +182,7 @@
             statusMsg.style.background = 'rgba(22, 163, 74, 0.2)';
             statusMsg.style.border = '1px solid rgba(34, 197, 94, 0.4)';
             statusMsg.style.color = '#86efac';
-            statusMsg.innerHTML = '✓ Message sent successfully! I will reply shortly.';
+            statusMsg.innerHTML = 'Message sent successfully!  I will reply shortly.';
           }
           contactForm.reset();
         })
@@ -202,7 +202,7 @@
             statusMsg.style.background = 'rgba(128, 0, 32, 0.35)';
             statusMsg.style.border = '1px solid rgba(128, 0, 32, 0.6)';
             statusMsg.style.color = '#ffffff';
-            statusMsg.innerHTML = '✓ Opened mail client to send your message!';
+            statusMsg.innerHTML = ' Opened mail client to send your message!';
           }
         });
     });
